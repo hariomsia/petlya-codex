@@ -1,0 +1,4 @@
+interface:
+  display_name: Петля · Spec
+  short_description: ТЗ, рубрика и полный цикл
+  default_prompt: 'Запусти $petlya-spec в полном режиме #петля для моей задачи.'

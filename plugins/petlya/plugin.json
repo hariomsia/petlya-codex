@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "petlya",
+  "version": "0.2.0",
+  "description": "Петля проверки для Codex: спецификация, сборка, проверка и адресные правки по одной рубрике.",
+  "author": {
+    "name": "Игорь • NeuroMarketing",
+    "url": "https://github.com/hariomsia"
+  },
+  "homepage": "https://github.com/hariomsia/petlya-codex",
+  "repository": "https://github.com/hariomsia/petlya-codex",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "review",
+    "workflow",
+    "marketing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Петля",
+        "shortDescription": "Спецификация, сборка, ревью",
+        "longDescription": "Один цикл для задач в Codex. Spec формулирует проверяемые требования, Build выполняет задачу, Review сверяет результат, выставляет оценку и возвращает точечные правки.",
+        "developerName": "Игорь • NeuroMarketing",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": "#петля. Составь критерии для моей задачи, выполни её и проверь результат по этим критериям."
+      }
+    }
+  }
+}

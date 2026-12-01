@@ -1,0 +1,4 @@
+interface:
+  display_name: Петля · Review
+  short_description: Приёмка по критериям и баллам
+  default_prompt: 'Используй $petlya-review для проверки результата по указанной спецификации.'

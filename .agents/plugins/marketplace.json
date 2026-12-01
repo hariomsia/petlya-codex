@@ -1,0 +1,15 @@
+{
+  "name": "petlya-codex",
+  "interface": {
+    "displayName": "Петля для Codex"
+  },
+  "plugins": [
+    {
+      "name": "petlya",
+      "source": {
+        "source": "local",
+        "path": "./plugins/petlya"
+      }
+    }
+  ]
+}

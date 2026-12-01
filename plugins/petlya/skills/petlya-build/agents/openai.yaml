@@ -1,0 +1,4 @@
+interface:
+  display_name: Петля · Build
+  short_description: Сборка и адресные исправления
+  default_prompt: 'Используй $petlya-build для выполнения задачи по указанной спецификации.'
